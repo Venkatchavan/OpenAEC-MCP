@@ -1,0 +1,37 @@
+{
+  "name": "open-aec-mcp-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Safety-first MCP platform for AEC desktop and cloud applications",
+  "license": "Apache-2.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "adapters/*"
+  ],
+  "scripts": {
+    "build": "tsc -b && node scripts/bundle-server.mjs",
+    "clean": "tsc -b --clean && node scripts/clean.mjs",
+    "dev": "npm run dev --workspace @venkatchavan/open-aec-mcp",
+    "docs:tools": "node scripts/generate-tool-docs.mjs",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc -b --pretty false",
+    "verify": "npm run build && npm run docs:tools && npm run lint && npm test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/node": "^24.0.0",
+    "@vitest/coverage-v8": "^4.1.9",
+    "eslint": "^10.0.0",
+    "esbuild": "^0.28.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.61.1",
+    "vitest": "^4.1.9"
+  }
+}

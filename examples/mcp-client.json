@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "open-aec": {
+      "command": "node",
+      "args": ["/absolute/path/to/OpenAEC-MCP/apps/mcp-server/dist/cli.js"],
+      "env": { "OPENAEC_MODE": "inspect" }
+    }
+  }
+}
+

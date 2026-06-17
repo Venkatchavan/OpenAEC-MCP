@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Venkatchavan/OpenAEC-MCP/schemas/config.schema.json",
+  "title": "OpenAEC MCP configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "transport": { "enum": ["stdio", "http"], "default": "stdio" },
+    "host": { "type": "string", "default": "127.0.0.1" },
+    "port": { "type": "integer", "minimum": 1024, "maximum": 65535, "default": 3000 },
+    "mode": { "enum": ["inspect", "assisted", "automation"], "default": "inspect" },
+    "httpToken": { "type": "string", "minLength": 32, "writeOnly": true },
+    "allowRemoteBind": { "type": "boolean", "default": false },
+    "auditFile": { "type": "string", "minLength": 1 },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "maxObjectsPerWrite": { "type": "integer", "minimum": 1, "default": 100 },
+        "maxObjectsPerDelete": { "type": "integer", "minimum": 0, "default": 0 },
+        "maxQueryResults": { "type": "integer", "minimum": 1, "maximum": 10000, "default": 500 },
+        "maxOperationDurationMs": { "type": "integer", "minimum": 100, "default": 30000 }
+      }
+    }
+  }
+}

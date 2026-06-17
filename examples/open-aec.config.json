@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/config.schema.json",
+  "transport": "stdio",
+  "host": "127.0.0.1",
+  "port": 3000,
+  "mode": "inspect",
+  "allowRemoteBind": false,
+  "limits": {
+    "maxObjectsPerWrite": 100,
+    "maxObjectsPerDelete": 0,
+    "maxQueryResults": 500,
+    "maxOperationDurationMs": 30000
+  }
+}
+

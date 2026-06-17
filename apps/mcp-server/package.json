@@ -1,0 +1,38 @@
+{
+  "name": "@venkatchavan/open-aec-mcp",
+  "version": "0.1.0",
+  "description": "Safety-first Model Context Protocol server for AEC applications",
+  "license": "Apache-2.0",
+  "type": "module",
+  "mcpName": "io.github.venkatchavan/open-aec-mcp",
+  "bin": { "open-aec-mcp": "./bundle/cli.js" },
+  "files": ["bundle/cli.js", "bundle/cli.js.map", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public", "provenance": true },
+  "repository": { "type": "git", "url": "git+https://github.com/Venkatchavan/OpenAEC-MCP.git" },
+  "bugs": { "url": "https://github.com/Venkatchavan/OpenAEC-MCP/issues" },
+  "homepage": "https://github.com/Venkatchavan/OpenAEC-MCP#readme",
+  "keywords": ["mcp", "aec", "cad", "bim", "gis", "autocad", "civil3d", "revit", "qgis", "freecad"],
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "build": "tsc -b && node ../../scripts/bundle-server.mjs",
+    "prepack": "npm run build && node ../../scripts/prepare-package.mjs",
+    "dev": "node --enable-source-maps --import=tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@opentelemetry/api": "^1.9.0",
+    "express": "^5.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@open-aec/audit-logger": "0.1.0",
+    "@open-aec/contracts": "0.1.0",
+    "@open-aec/safety-engine": "0.1.0",
+    "@open-aec/shared-types": "0.1.0",
+    "@open-aec/test-fixtures": "0.1.0",
+    "@open-aec/tool-catalog": "0.1.0",
+    "@open-aec/validation": "0.1.0",
+    "@types/express": "^5.0.6",
+    "tsx": "^4.21.0"
+  }
+}

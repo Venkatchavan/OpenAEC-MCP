@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared-types" },
+    { "path": "packages/units" },
+    { "path": "packages/geometry" },
+    { "path": "packages/coordinate-systems" },
+    { "path": "packages/contracts" },
+    { "path": "packages/audit-logger" },
+    { "path": "packages/safety-engine" },
+    { "path": "packages/validation" },
+    { "path": "packages/tool-catalog" },
+    { "path": "packages/test-fixtures" },
+    { "path": "apps/mcp-server" }
+  ]
+}
+
