@@ -26,12 +26,12 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
-    "@types/node": "^24.0.0",
-    "@vitest/coverage-v8": "^4.1.9",
-    "eslint": "^10.0.0",
-    "esbuild": "^0.28.1",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.61.1",
+    "@types/node": "^26.2.0",
+    "@vitest/coverage-v8": "^4.1.10",
+    "eslint": "^10.8.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.66.0",
     "vitest": "^4.1.9"
   }
 }
