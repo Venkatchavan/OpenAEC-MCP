@@ -10,7 +10,7 @@
     "@open-aec/geometry": "0.1.0",
     "@open-aec/shared-types": "0.1.0",
     "@open-aec/units": "0.1.0",
-    "zod": "^4.4.3"
+    "zod": "^4.5.4"
   }
 }
 
